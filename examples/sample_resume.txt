@@ -1,0 +1,7 @@
+SAMPLE RESUME (replace with your own)
+Final-year AIML engineering student.
+Skills: Python, NumPy, pandas, scikit-learn, TensorFlow, NLP, FastAPI, Docker, Git, SQL
+Projects:
+- DocMind: retrieval-augmented question answering with hybrid search and citations
+- ChurnGuard: churn prediction service with a FastAPI endpoint and Docker image
+- RecSys Lab: recommender systems (matrix factorization, item-KNN) with ranking metrics
